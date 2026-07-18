@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AnimeVerse | Anime Recommendations</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    height:70vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+header h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:20px;
+    color:#ddd;
+}
+
+.search-box{
+    margin-top:30px;
+}
+
+.search-box input{
+    width:320px;
+    max-width:90%;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:30px;
+    font-size:16px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:60px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.4s;
+    animation:fadeUp 1s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 15px 30px rgba(0,255,255,.3);
+}
+
+.card img{
+    width:100%;
+    height:360px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h2{
+    margin-bottom:10px;
+}
+
+.creator{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.rating{
+    color:gold;
+    margin-bottom:10px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#020617;
+    color:#aaa;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<h1>AnimeVerse</h1>
+<p>Discover the Best Anime Recommendations</p>
+
+<div class="search-box">
+<input type="text" id="search" placeholder="Search Anime...">
+</div>
+
+</div>
+</header>
+
+<section class="container">
+
+<h1 class="section-title">Top Anime Picks</h1>
+
+<div class="cards" id="animeContainer">
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/9/99/Attack_on_Titan_S1_DVD.jpg">
+<div class="card-content">
+<h2>Attack on Titan</h2>
+<div class="creator">Studio: Wit Studio / MAPPA</div>
+<div class="rating">⭐⭐⭐⭐⭐</div>
+<p>Humanity fights against terrifying Titans in one of the greatest dark fantasy anime ever created.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/9/9a/Demon_Slayer_-_Kimetsu_no_Yaiba%2C_volume_1.jpg">
+<div class="card-content">
+<h2>Demon Slayer</h2>
+<div class="creator">Studio: Ufotable</div>
+<div class="rating">⭐⭐⭐⭐⭐</div>
+<p>Tanjiro begins an emotional journey to save his sister and defeat powerful demons.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/6/65/Death_Note_Vol_1.jpg">
+<div class="card-content">
+<h2>Death Note</h2>
+<div class="creator">Studio: Madhouse</div>
+<div class="rating">⭐⭐⭐⭐⭐</div>
+<p>A genius student discovers a notebook capable of killing anyone whose name is written in it.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/6/6f/Jujutsu_Kaisen_volume_1_cover.jpg">
+<div class="card-content">
+<h2>Jujutsu Kaisen</h2>
+<div class="creator">Studio: MAPPA</div>
+<div class="rating">⭐⭐⭐⭐⭐</div>
+<p>Yuji Itadori joins powerful sorcerers to battle deadly curses threatening humanity.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/4/46/One_Piece_Volume_1.jpg">
+<div class="card-content">
+<h2>One Piece</h2>
+<div class="creator">Creator: Eiichiro Oda</div>
+<div class="rating">⭐⭐⭐⭐⭐</div>
+<p>Monkey D. Luffy sails across the Grand Line to become the Pirate King with his crew.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/en/6/6b/NarutoCoverTankobon1.jpg">
+<div class="card-content">
+<h2>Naruto</h2>
+<div class="creator">Creator: Masashi Kishimoto</div>
+<div class="rating">⭐⭐⭐⭐⭐</div>
+<p>An energetic ninja dreams of becoming Hokage while protecting his village.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>Made with ❤️ for Anime Fans | AnimeVerse 2026</p>
+</footer>
+
+<script>
+
+const search=document.getElementById("search");
+
+search.addEventListener("keyup",()=>{
+
+let value=search.value.toLowerCase();
+
+let cards=document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+
+let title=card.querySelector("h2").textContent.toLowerCase();
+
+if(title.includes(value)){
+card.style.display="block";
+}
+else{
+card.style.display="none";
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
